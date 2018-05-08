@@ -1,6 +1,6 @@
 # Day 1
 
-#### Standup
+### Standup
 
 We first spent some time to set up the project as per coach requirements.
 

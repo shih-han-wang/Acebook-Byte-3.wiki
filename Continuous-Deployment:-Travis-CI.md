@@ -8,7 +8,8 @@ We can initially use it to test commits made to a repo, nd Travis CI will attemp
 
 [Travis CI: Building a Ruby Project](https://docs.travis-ci.com/user/languages/ruby/)
 
-### Web server setup guides:
+[Travis CI: Databases](https://docs.travis-ci.com/user/database-setup/)
+
 [Travis CI: Heroku deployment](https://docs.travis-ci.com/user/deployment/heroku/)
 
 [Travis CI: AWS CodeDeploy](https://docs.travis-ci.com/user/deployment/codedeploy/)

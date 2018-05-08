@@ -23,3 +23,5 @@ Good that we've set deadlines for when to stop research and start writing code, 
 * Setup Docker
 * Research Active Record for RoR MVC.
 * Maybe look into applying rails application for user login/logout.
+
+Meet up at 9.30am for Day 2 Stand-up!

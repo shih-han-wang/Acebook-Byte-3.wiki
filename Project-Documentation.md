@@ -28,6 +28,8 @@ Good that we've set deadlines for when to stop research and start writing code, 
 
 Meet up at 9.30am for Day 2 Stand-up!
 
+---
+
 # Day 2: Wednesday 10th May
 
 ### Daily Surgery
@@ -59,6 +61,8 @@ Rails also requires all files!!
 
 Heroku repo needs to have collaborators assigned by the creator.
 Travis CI passing can then deploy to Heroku, or it can wait for CI to pass on GitHub before deploying to Heroku from GitHub.
+
+---
 
 ### Standup
 

@@ -59,3 +59,10 @@ Rails also requires all files!!
 
 Heroku repo needs to have collaborators assigned by the creator.
 Travis CI passing can then deploy to Heroku, or it can wait for CI to pass on GitHub before deploying to Heroku from GitHub.
+
+### Standup
+
+We agreed that we will work on setting up Heroku, linking it to Travis or Github, and then setting up a Docker afterwards.
+
+### Progress
+

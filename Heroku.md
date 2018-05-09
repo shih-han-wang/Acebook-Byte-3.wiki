@@ -36,3 +36,7 @@ $ heroku create
 `heroku pg:psql`
 
 ### [Visit your application](https://devcenter.heroku.com/articles/getting-started-with-rails5#visit-your-application)
+
+### [For an existing Heroku app](https://devcenter.heroku.com/articles/git#for-an-existing-heroku-app)
+If you have already created your Heroku app, you can easily add a remote to your local repository with the heroku git:remote command. All you need is your Heroku app’s name:
+`heroku git:remote -a thawing-inlet-61413`

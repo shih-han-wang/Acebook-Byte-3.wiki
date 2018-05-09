@@ -32,4 +32,7 @@ $ heroku create
 
 `heroku run rake db:migrate`
 
+- check heroic db, run:
+`heroku pg:psql`
+
 ### [Visit your application](https://devcenter.heroku.com/articles/getting-started-with-rails5#visit-your-application)

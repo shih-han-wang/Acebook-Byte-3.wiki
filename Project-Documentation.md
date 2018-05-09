@@ -70,3 +70,6 @@ We agreed that we will work on setting up Heroku, linking it to Travis or Github
 
 ### Progress
 
+#### Heroku setup
+
+We set up Heroku using Shih Han's machine and account. We initially thought that we had some errors in getting it up, but realised that we were deploying something that has no homepage. We specified the route `/post` and verified that it worked.

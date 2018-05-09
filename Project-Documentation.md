@@ -1,4 +1,4 @@
-# Day 1
+# Day 1: Tuesday 9th May
 
 ### Standup
 
@@ -27,3 +27,35 @@ Good that we've set deadlines for when to stop research and start writing code, 
 * Maybe look into applying rails application for user login/logout.
 
 Meet up at 9.30am for Day 2 Stand-up!
+
+# Day 2: Wednesday 10th May
+
+### Daily Surgery
+
+#### What is the difference between a CI and a Docker???
+
+Travis autoruns the test. Docker wraps everything into a container. Project has a lot of dependencies. In order to work on the project we need to have all the correct dependencies. Instea of using our local machines, we can use a virtual machine and pull the container that has the correct dependencies.
+
+#### Testing
+
+Unit tests (isolated) should cover 100% of the codebase.
+Integration tests (are like unit tests, but involves integrating different components together.
+Controller tests.
+Feature tests (testing from the user's perspectives).
+
+In rails, we only do unit tests and feature tests, as feature tests also cover integration and controller tests.
+
+A controller test focuses on the response results, but in rails apps we only care about the feature testing that focuses on what the client side sees.
+
+Models come in as part of the unit test. Models will have the logic that's required to manipulate data that the app needs.
+`ActiveRecord` is a gem that turns ruby methods and classes into SQL commands.
+
+Rails auto-generates controller and models tests.
+Rails also requires all files!!
+
+`puts object.active_record_method.to_sql`: The `.to_sql` method can be used to check what the ActiveRecord method does in SQL.
+
+#### Does the repo owner need to setup Heroku?
+
+Heroku repo needs to have collaborators assigned by the creator.
+Travis CI passing can then deploy to Heroku, or it can wait for CI to pass on GitHub before deploying to Heroku from GitHub.

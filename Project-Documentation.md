@@ -74,3 +74,5 @@ We set up Heroku using Shih Han's machine and account. We initially thought that
 We also verified that the Heroku database is working, and we figured out that we can access it via `heroku pg:psql`.
 
 We have managed to get the Heroku repos to link to our local machine remotes.
+
+We also started to try Heroku pipelines. We had some issues with finding the right commands/syntaxing in the `app.json` file that Heroku uses.

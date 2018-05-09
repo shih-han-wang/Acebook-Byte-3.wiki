@@ -8,19 +8,19 @@ We decided to do some initial research for the first few hours to get some idea 
 
 Our first tasks we've split up is to look into some of the main technologies that we will have to use. We used the Maker's premade Trello Board as a good start for objectives to cover.
 
-### Progress
+## Progress
 
 After getting the basics like `rubocop` and `simplecov` installed, we focused on working through implementing Travis CI. We came to a summary that Travis CI is a virtual testing environment that takes in a repo and tries to run everything. In order to get this to work for the repo at it's current state, we needed to get Travis CI to make the required databases on it's virtual environment.
 
 We made a `.travis.yml` file, and then added some dependency information as well as command line stuff that we did when we manually set everything up.
 
-### Retro
+## Retro
 
 Possibility of pairing came up as a topic, but we've agreed that it might not be viable until we're writing logic? We can ask the coach on this.
 
 Good that we've set deadlines for when to stop research and start writing code, as it is easy to simply keep doing a load of reading.
 
-#### Things to do in Day 2:
+### Things to do in Day 2:
 * Setup Heroku
 * Setup Docker
 * Research Active Record for RoR MVC.
@@ -32,13 +32,13 @@ Meet up at 9.30am for Day 2 Stand-up!
 
 # Day 2: Wednesday 10th May
 
-### Daily Surgery
+## Daily Surgery
 
-#### What is the difference between a CI and a Docker???
+### What is the difference between a CI and a Docker???
 
 Travis autoruns the test. Docker wraps everything into a container. Project has a lot of dependencies. In order to work on the project we need to have all the correct dependencies. Instea of using our local machines, we can use a virtual machine and pull the container that has the correct dependencies.
 
-#### Testing
+### Testing
 
 Unit tests (isolated) should cover 100% of the codebase.
 Integration tests (are like unit tests, but involves integrating different components together.
@@ -57,17 +57,17 @@ Rails also requires all files!!
 
 `puts object.active_record_method.to_sql`: The `.to_sql` method can be used to check what the ActiveRecord method does in SQL.
 
-#### Does the repo owner need to setup Heroku?
+### Does the repo owner need to setup Heroku?
 
 Heroku repo needs to have collaborators assigned by the creator.
 Travis CI passing can then deploy to Heroku, or it can wait for CI to pass on GitHub before deploying to Heroku from GitHub.
 
-### Standup
+## Standup
 
 We agreed that we will work on setting up Heroku, linking it to Travis or Github, and then setting up a Docker afterwards.
 
-### Progress
+## Progress
 
-#### Heroku setup
+### Heroku setup
 
 We set up Heroku using Shih Han's machine and account. We initially thought that we had some errors in getting it up, but realised that we were deploying something that has no homepage. We specified the route `/post` and verified that it worked.

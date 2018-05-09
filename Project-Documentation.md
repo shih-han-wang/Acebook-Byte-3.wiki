@@ -10,7 +10,9 @@ Our first tasks we've split up is to look into some of the main technologies tha
 
 ### Progress
 
-After getting the basics like `rubocop` and `simplecov` installed, we focused on working through implementing Travis CI. We came to a summary that Travis CI is a virtual testing environment that takes in a repo and tries to run everything. In order to get this to work for the repo at it's current state, we made a `.travis.yml` file, and then added some dependency information as well as command line stuff that we did when we manually set everything up.
+After getting the basics like `rubocop` and `simplecov` installed, we focused on working through implementing Travis CI. We came to a summary that Travis CI is a virtual testing environment that takes in a repo and tries to run everything. In order to get this to work for the repo at it's current state, we needed to get Travis CI to make the required databases on it's virtual environment.
+
+We made a `.travis.yml` file, and then added some dependency information as well as command line stuff that we did when we manually set everything up.
 
 ### Retro
 

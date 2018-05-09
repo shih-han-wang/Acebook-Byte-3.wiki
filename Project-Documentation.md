@@ -1,6 +1,6 @@
 # Day 1: Tuesday 9th May
 
-### Standup
+## Standup
 
 We first spent some time to set up the project as per coach requirements.
 
@@ -61,8 +61,6 @@ Rails also requires all files!!
 
 Heroku repo needs to have collaborators assigned by the creator.
 Travis CI passing can then deploy to Heroku, or it can wait for CI to pass on GitHub before deploying to Heroku from GitHub.
-
----
 
 ### Standup
 

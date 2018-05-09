@@ -75,4 +75,11 @@ We also verified that the Heroku database is working, and we figured out that we
 
 We have managed to get the Heroku repos to link to our local machine remotes.
 
-We also started to try Heroku pipelines. We had some issues with finding the right commands/syntaxing in the `app.json` file that Heroku uses.
+Ed the coach helped explain a lot in regards to Git/GitHub workflow, and how that integrates to Travis CI automated testing and Heroku pipeline review app triggers. He also explained a little bit how Rails sorts out the routing.
+
+## Retro
+
+* We had some issues with finding the right commands/syntaxing in the `app.json` file that the different Heroku environments uses. We need to be able to setup databases in each.
+* We decided to look into integrating docker at a later stage.
+* We should spend some time to read into how Rails work.
+* After this reading, we can start on implementing user stories tomorrow.

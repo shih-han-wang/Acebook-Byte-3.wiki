@@ -119,5 +119,6 @@ We went into the test environment set up on Heroku to try out the features provi
 
 We've noticed that when we try to logout, we can't do it. Devise seems to create routes for sign up and sign in, but not for signing out (deleting sessions).
 
+## Retro
 
 We asked Ed for some feedback, and he said that we should switch around our process of learning: Do then document instead of reading then doing. The documenting will help us refer to revelations that we had in regards to our experiments.

@@ -95,3 +95,14 @@ Ed the coach helped explain a lot in regards to Git/GitHub workflow, and how tha
 * Look into the list of features that we need to add to the project
 * Choose one of those features and then break that down into smaller problems in a diagram
 * Once there is a problem that's easy enough to solve, take that problem and start the TDD cycle.
+
+## Progress
+
+### Setting up Devise
+
+As the Devise documentation is extremely good, we followed the set-up instructions. This sorted out the routing,  ORM/database migration
+
+### Managing databases within Devise using Active Record
+
+When we have setup the database migration, it would use the migration file once and then never use it again.
+`rails g migration filename` creates a migration file. We can add setup instructions. From there, we can run the migration to carry out the changes to the database.

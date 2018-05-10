@@ -96,6 +96,10 @@ Ed the coach helped explain a lot in regards to Git/GitHub workflow, and how tha
 * Choose one of those features and then break that down into smaller problems in a diagram
 * Once there is a problem that's easy enough to solve, take that problem and start the TDD cycle.
 
+## Standup
+
+* We have decided that we have a solution with database integration with different Heroku environments. 
+
 ## Progress
 
 ### Setting up Devise

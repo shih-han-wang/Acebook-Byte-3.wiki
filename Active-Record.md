@@ -7,7 +7,7 @@ Using ORM, properties and relationships of objects can be stored in databases wi
 
 Active Record converts Ruby into SQL commands.
 
-## Creating Active Record Models
+## Active Record syntaxing
 
 To create an Active Record model, subclass the `ApplicationRecord` class:
 ```

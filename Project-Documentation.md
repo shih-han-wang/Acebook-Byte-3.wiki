@@ -83,3 +83,15 @@ Ed the coach helped explain a lot in regards to Git/GitHub workflow, and how tha
 * We decided to look into integrating docker at a later stage.
 * We should spend some time to read into how Rails work.
 * After this reading, we can start on implementing user stories tomorrow.
+
+---
+
+# Day 3: Thursday 10th May
+
+## Daily Surgery
+
+### Where do we go from where we are right now?
+
+* Look into the list of features that we need to add to the project
+* Choose one of those features and then break that down into smaller problems in a diagram
+* Once there is a problem that's easy enough to solve, take that problem and start the TDD cycle.

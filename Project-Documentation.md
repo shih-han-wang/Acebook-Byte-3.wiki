@@ -108,7 +108,11 @@ As a reminder, the manual command we need to run is `heroku run rake db:migrate 
 
 As the Devise documentation is extremely good, we followed the set-up instructions. This sorted out the routing,  ORM/database migration
 
-### Managing databases within Devise using Active Record
+#### Managing databases within Devise using Active Record
 
 When we have setup the database migration, it would use the migration file once and then never use it again.
 `rails g migration filename` creates a migration file. We can add setup instructions. From there, we can run the migration to carry out the changes to the database.
+
+#### Testing the sign up/login/logout
+
+We went into the test environment set up on Heroku to try out the features provided by Devise. We realised that the blue background we had made it really difficult to see any buttons on the page.

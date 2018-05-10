@@ -98,7 +98,9 @@ Ed the coach helped explain a lot in regards to Git/GitHub workflow, and how tha
 
 ## Standup
 
-* We have decided that we have a solution with database integration with different Heroku environments, so we do not need to configure the `app.json` file to do this manually. As a reminder, the manual command we need to run is `heroku run rake db:migrate --app heroku-environment-name`
+* We have decided that we have a solution with database integration with different Heroku environments, so we do not need to configure the `app.json` file to do this manually. 
+
+As a reminder, the manual command we need to run is `heroku run rake db:migrate --app heroku-environment-name`.
 
 ## Progress
 

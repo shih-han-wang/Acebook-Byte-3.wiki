@@ -124,3 +124,7 @@ We've noticed that when we try to logout, we can't do it. Devise seems to create
 We asked Ed for some feedback, and he said that we should switch around our process of learning: Do then document instead of reading then doing. The documenting will help us refer to revelations that we had in regards to our experiments.
 
 Tomorrow, we feel like we would want to continue with fleshing out the feature of logging out of AceBook.
+
+# Day 4 Friday 11th May
+
+## Standup

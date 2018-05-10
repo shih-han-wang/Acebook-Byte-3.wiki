@@ -118,3 +118,6 @@ When we have setup the database migration, it would use the migration file once 
 We went into the test environment set up on Heroku to try out the features provided by Devise. We realised that the blue background we had made it really difficult to see any buttons on the page. We changed the webpage to grey instead!
 
 We've noticed that when we try to logout, we can't do it. Devise seems to create routes for sign up and sign in, but not for signing out (deleting sessions).
+
+
+We asked Ed for some feedback, and he said that we should switch around our process of learning: Do then document instead of reading then doing. The documenting will help us refer to revelations that we had in regards to our experiments.

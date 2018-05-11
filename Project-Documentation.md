@@ -140,3 +140,6 @@ We previously thought that we needed to add the commands in the `app.json` file.
 [Mentalized: Rails migrations on Heroku Deploy](https://mentalized.net/journal/2017/04/22/run-rails-migrations-on-heroku-deploy/)
 
 It turns out that we need to edit the `Procfile` so that it knows that it prepares the app before release.
+
+Password: 123456
+Email: test2@gmail.com

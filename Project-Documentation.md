@@ -129,6 +129,7 @@ Tomorrow, we feel like we would want to continue with fleshing out the feature o
 
 ## Standup
 
+We decided to split off: Jihin will look into the auto-migration issue with Heroku, Shih Han and Irbe will look into the implementation of logging out.
 
 ## Progress
 

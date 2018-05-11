@@ -129,7 +129,7 @@ Tomorrow, we feel like we would want to continue with fleshing out the feature o
 
 ## Standup
 
-We decided to split off: Jihin will look into the auto-migration issue with Heroku, Shih Han and Irbe will look into the implementation of logging out.
+We decided to split off: Jihin will look into the auto-migration issue with Heroku for 20 minutes, Shih Han and Irbe will look into the implementation of logging out. Once one thing has been done, we can join together on the incompleted task and mob it to completion.
 
 ## Progress
 

@@ -40,3 +40,11 @@ $ heroku create
 ### [For an existing Heroku app](https://devcenter.heroku.com/articles/git#for-an-existing-heroku-app)
 If you have already created your Heroku app, you can easily add a remote to your local repository with the heroku git:remote command. All you need is your Heroku app’s name:
 `heroku git:remote -a thawing-inlet-61413`
+
+### Auto-migration when creating a test environment via pull requests
+
+We previously thought that we needed to add the commands in the `app.json` file.
+
+[Mentalized: Rails migrations on Heroku Deploy](https://mentalized.net/journal/2017/04/22/run-rails-migrations-on-heroku-deploy/)
+
+It turns out that we need to edit the `Procfile` so that it knows that it prepares the app before release.

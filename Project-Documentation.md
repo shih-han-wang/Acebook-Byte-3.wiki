@@ -153,3 +153,9 @@ Password: TestTest123
 
 ## Standup
 We have a backlog of tasks to be finsihed over a 2 days sprint. We have spent some time splitting tasks into smaller units and classifying them by importance. We started the day with reviewing user signout that we semi-finished last week. We will now work on small tasks individually- Jihin will add date and time to posts, Shih Han will work on adding user ids to posts and Irbe will work on storing usernames.
+
+## Progress
+
+### Adding date and time to post view -Jihin
+A line within the `@posts.each do` loop has been added to the `index.html.erb` file. This takes the information from the relevant database column name. Right now I have `updated_at` showing. Later on we can have an if statement to show `created_at` if both column time and date is the same, and if not, show `updated_at`.
+We can also use the same method to show usernames for the posts.

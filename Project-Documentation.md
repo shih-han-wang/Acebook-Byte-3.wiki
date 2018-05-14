@@ -143,3 +143,8 @@ It turns out that we need to edit the `Procfile` so that it knows that it prepar
 
 Password: 123456
 Email: test2@gmail.com
+
+# Day 5, Monday 14th May 
+
+## Standup
+We have a backlog of tasks to be finsihed over a 2 days sprint. We have spent some time splitting tasks into smaller units and classifying them by importance. We started the day with reviewing user signout that we semi-finished last week. We will now work on small tasks individually- Jihin will add date and time to posts, Shih Han will work on adding user ids to posts and Irbe will work on storing usernames.

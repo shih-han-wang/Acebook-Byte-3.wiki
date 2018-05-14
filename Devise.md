@@ -13,4 +13,6 @@ https://github.com/plataformatec/devise#getting-started
 https://guides.railsgirls.com/devise
 sign_up (Devise::RegistrationsController#create) - Permits authentication keys plus password and password_confirmation
 
+### Adding more fields to database
+A good tutorial on adding username to default devise user configuration before_action https://github.com/plataformatec/devise/wiki/How-To:-Allow-users-to-sign-in-using-their-username-or-email-address
 

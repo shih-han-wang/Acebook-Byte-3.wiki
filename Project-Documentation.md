@@ -144,6 +144,11 @@ It turns out that we need to edit the `Procfile` so that it knows that it prepar
 Password: 123456
 Email: test2@gmail.com
 
+User with a username:
+Username: TestUser
+Email: testingagain@gmail.com
+Password: TestTest123
+
 # Day 5, Monday 14th May 
 
 ## Standup

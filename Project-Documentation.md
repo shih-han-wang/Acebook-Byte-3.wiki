@@ -159,3 +159,19 @@ We have a backlog of tasks to be finsihed over a 2 days sprint. We have spent so
 ### Adding date and time to post view -Jihin
 A line within the `@posts.each do` loop has been added to the `index.html.erb` file. This takes the information from the relevant database column name. Right now I have `updated_at` showing. Later on we can have an if statement to show `created_at` if both column time and date is the same, and if not, show `updated_at`.
 We can also use the same method to show usernames for the posts.
+
+
+# Day 6 Tuesday 15th May
+
+## Progress
+
+We've managed to implement edit and delete onto the posts, and also included some basic restrictions to prevent other users from accessing that stuff:
+* An `if` statement that checks if the `current_user.id` matches the post's user_id. If it's true, it'll allow access to the edit page(stops someone from manually accessing the `/post.id/edit` page. If false, it'll reload the post page, effectively stopping access from the edit page.
+* `if` statement checks `current_user.id` with post.user_id. If true, it'll display the edit and delete links for the current user.
+
+## Standup @ 2.30pm
+
+Unfortunately Irbe couldn't come in today. Strangely we had good timing where Ed posted a new urgent requirement. Shih Han and Jihin merged our work to the master branch after verifying our changes work, and then went onto discussing the user wall requirement that was set.
+We decided that we need to get the `:user_id` routes sorted out first, and then editing the references to wall for the posts table.
+
+Jihin will try and look into Bootstrap while Shih Han looks into a possible solution to the wall routing.

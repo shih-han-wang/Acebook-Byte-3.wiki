@@ -175,3 +175,17 @@ Unfortunately Irbe couldn't come in today. Strangely we had good timing where Ed
 We decided that we need to get the `:user_id` routes sorted out first, and then editing the references to wall for the posts table.
 
 Jihin will try and look into Bootstrap while Shih Han looks into a possible solution to the wall routing.
+
+# Day 7 Wednesday 16th May
+
+## Workshop
+
+We went through the process of estimating the cards for Ed's new urgent requirements. With that, we also reviewed the waffle-board usage. We've realised that we did not use the estimation feature of the website much, and that we should really try to estimate as much as possible. One group did estimation by catagorising "easy", "medium" and "hard" just to simplify the process. 
+After the workshop, we got some help from Eddie the coach. We filled him in with the progress of our group, and then where we were stuck at.
+There was some confusion with how some of the new urgent requirements would be fulfilled. Eddie thought that we should try to ensure that we understand the user's requirements before translating them into more technical specifications.
+
+We also went through how some of the RSpec testing works, as we have not applied any testing so far. It was agreed with Ed that we should finish off any code that we were writing, and then from here on out, TDD everything.
+
+## Standup
+
+The standup was mainly filling in Irbe with what has happened over the last day and a half and then touch base with what needed to be done.
